@@ -1,0 +1,7 @@
+{
+  "name": "DJAJA LISTRIK Logistics Hub",
+  "description": "Digital inventory management and virtual warehouse system for Djaja Listrik electrical components, featuring real-time tracking and AI-powered logistics optimization.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
